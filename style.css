@@ -1,0 +1,17 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Open+Sans:ital,wght@0,300..800;1,300..800&display=swap');
+
+p {font-family: "Open Sans", sans-serif;}
+
+@font-face { font-family: "Bergdool"; src: url("fonts/Bergdool.ttf") format("truetype"); 
+font-weight: normal;
+font-style: normal;
+}
+h1, h2 {font-family: "Bergdool", serif;
+}
+
+body {
+    margin: 0;
+    padding: 2rem;
+    line-height: 1.5;
+}
